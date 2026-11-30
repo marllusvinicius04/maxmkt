@@ -1,0 +1,5 @@
+MAX AGÊNCIA — Site institucional
+Publique index.html, style.css, script.js e favicon.svg na mesma pasta do GitHub Pages.
+Em script.js, preencha WHATSAPP com o número comercial incluindo DDI e DDD. Sem número, o formulário apenas prepara/copia a mensagem, não envia dados.
+A logo oficial é carregada pela URL informada. Não foi possível verificar o arquivo nesta sessão; se falhar, aparece o nome MAX em texto. O favicon é provisório.
+Valores de eventos e audiovisual avulso são sob orçamento, pois não foram aprovados.
